@@ -1,1 +1,6 @@
-Lista de Utilizadores
+# Lista de Utilizadores
+
+* Desenvolvedores
+* Organizadores
+* Gerentes
+* Participantes
