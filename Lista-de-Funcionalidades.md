@@ -1,50 +1,46 @@
-#Lista de Funcionalidades
+# 1. Inscrição no evento
 
-1. Inscrição no evento
+    Permite que pessoas se inscrevam no evento.
 
-⋅⋅⋅⋅Permite que pessoas se inscrevam no evento.
-⋅⋅⋅⋅⋅*Desenvolvedores
-⋅⋅⋅⋅⋅*Espectadores
+     * Desenvolvedores
+     * Espectadores
 
-2. Inscrição nos torneios
+# 2. Inscrição nos torneios
 
-.....Permite que participantes se inscrevam nos torneios.
-......*Desenvolvedores
-......*Participantes
+    Permite que participantes se inscrevam nos torneios.
 
-3. Pagamentos de vários tipos
+     * Desenvolvedores
+     * Participantes
 
-.....Permite que os utilizadores enviem pagamentos para inscrições, lojas, etc.
-......*Desenvolvedores
-......*Organizadores
-......*Gerentes
-......*Participantes
-......*Espectadores
+# 3. Pagamentos de vários tipos
 
-4. Criar os torneios
+    Permite que os utilizadores enviem pagamentos para inscrições, lojas, etc.
 
-.....Permite criar novas páginas para os torneios que irão decorrer.
+     * Desenvolvedores
+     * Organizadores
+     * Gerentes
+     * Participantes
+     * Espectadores
 
-......*Desenvolvedores
+# 4. Criar os torneios
 
-......*Organizadores
+    Permite criar novas páginas para os torneios que irão decorrer.
 
-5. Editar os torneios
+     * Desenvolvedores
+     * Organizadores
 
-.....Permite atualizar páginas dos torneios que estão a decorrer.
+# 5. Editar os torneios
 
-......*Desenvolvedores
+    Permite atualizar páginas dos torneios que estão a decorrer.
 
-......*Organizadores
+     * Desenvolvedores
+     * Organizadores
+     * Gerentes
 
-......*Gerentes
+# 6. Consultar os resultados dos torneios
 
-6. Consultar os resultados dos torneios
+    Permite consultar em tempo real os resultados dos diversos torneios.
 
-.....Permite consultar em tempo real os resultados dos diversos torneios.
-
-......*Desenvolvedores
-
-......*Organizadores
-
-......*Gerentes
+     * Desenvolvedores
+     * Organizadores
+     * Gerentes
