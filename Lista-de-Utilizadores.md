@@ -4,3 +4,4 @@
 * Organizadores
 * Gerentes
 * Participantes
+* Espectadores
