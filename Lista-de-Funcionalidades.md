@@ -3,7 +3,9 @@
 1. Inscrição no evento
 
     Permite que pessoas se inscrevam no evento.
+     
      *Desenvolvedores
+     
      *Espectadores
 
 2. Inscrição nos torneios
