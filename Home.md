@@ -4,6 +4,6 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento um siste
 
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 
-[Lista de Utilizadores](https://github.com/Diogo-51363/NEEI-LAN-Party-2026/wiki/Lista-de-Utilizadores)
+[Lista de Funcionalidades](https://github.com/Diogo-51363/NEEI-LAN-Party-2026/wiki/Lista-de-Funcionalidades)
 
-[Lista de Funcionalidades](https://www.google.pt)
+[Lista de Utilizadores](https://github.com/Diogo-51363/NEEI-LAN-Party-2026/wiki/Lista-de-Utilizadores)
