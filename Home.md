@@ -7,3 +7,5 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 [Lista de Funcionalidades](https://github.com/Diogo-51363/NEEI-LAN-Party-2026/wiki/Lista-de-Funcionalidades)
 
 [Lista de Utilizadores](https://github.com/Diogo-51363/NEEI-LAN-Party-2026/wiki/Lista-de-Utilizadores)
+
+[Restrições do Sistema]()
