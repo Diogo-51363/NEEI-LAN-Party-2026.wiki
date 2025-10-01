@@ -5,3 +5,4 @@
 * Somente participantes podem inscrever-se em torneios
 * Apenas utilizadores previligiados podem criar e atualizar torneios
 * Todos os utilizadores podem ver os dados dos torneios
+* Apenas os participantes inscritos num dado torneio podem participar nesse torneio 
