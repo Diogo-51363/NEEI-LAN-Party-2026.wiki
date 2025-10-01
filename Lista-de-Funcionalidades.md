@@ -44,3 +44,5 @@
      * Desenvolvedores
      * Organizadores
      * Gerentes
+     * Participantes
+     * Espectadores
