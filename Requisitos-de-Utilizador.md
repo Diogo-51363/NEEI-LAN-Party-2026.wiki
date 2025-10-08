@@ -16,5 +16,5 @@
 
 
 #5. Consulta de resultados
-*O sistema deve permitir que os utilizadores possam consultar os resultados de cada torneio em tempo real.<br>
-*O sistema deve permitir que os utilizadores possam consultar os resultados após cada torneio.
+* O sistema deve permitir que os utilizadores possam consultar os resultados de cada torneio em tempo real.<br>
+* O sistema deve permitir que os utilizadores possam consultar os resultados após cada torneio.
