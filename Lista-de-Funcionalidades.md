@@ -14,7 +14,7 @@
 
 # 3. Pagamentos de vários tipos
 
-    Permite que os utilizadores enviem pagamentos para inscrições, lojas, etc.
+    Permite que os utilizadores enviem pagamentos.
 
      * Desenvolvedores
      * Organizadores
