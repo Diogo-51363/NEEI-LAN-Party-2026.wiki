@@ -11,10 +11,10 @@
 
 
 # 4. Gestão de torneios
-4.1. O sistema deve permitir a crição de novos torneios.<br>
+>4.1. O sistema deve permitir a crição de novos torneios.<br>
 4.2. O sistema deve permitir a edição dos torneios já existentes.
 
 
 # 5. Consulta de resultados
-5.1. O sistema deve permitir que os utilizadores possam consultar os resultados de cada torneio em tempo real.<br>
+>5.1. O sistema deve permitir que os utilizadores possam consultar os resultados de cada torneio em tempo real.<br>
 5.2. O sistema deve permitir que os utilizadores possam consultar os resultados após cada torneio.
