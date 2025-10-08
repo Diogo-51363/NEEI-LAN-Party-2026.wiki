@@ -1,6 +1,6 @@
 #1. Gestão de inscrições no evento
-> O sistema deve permitir aos utilizadores registarem-se no evento como participantes ou espectadores.<br>
-O sistema deve permitir o registo de utilizadores externos à universidade.
+* O sistema deve permitir aos utilizadores registarem-se no evento como participantes ou espectadores.<br>
+* O sistema deve permitir o registo de utilizadores externos à universidade.
 
 #2. Gestão de inscrições em torneios
 > O sistema deve permitir aos participantes inscreverem-se nos torneios.
