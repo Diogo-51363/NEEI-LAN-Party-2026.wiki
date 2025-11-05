@@ -41,7 +41,7 @@
 > \+ nome: String [1] <br>
 > \+ data: DateTime [1] <br>
 > \+ participantes: Integer [1] <br>
-< \+ resultado: String [1] <br>
+> \+ resultado: String [1] <br>
 > \+ estado: String [1] <br>
 
 
@@ -69,25 +69,47 @@
 # Operações
 
 ## Utilizador <br>
+> \+ inscriçãoEvento () : InscricaoEvento <br>
+> \+ cancelarInscriçãoEvento () : Boolean <br>
+> \+ inscriçãoTorneio (torneio: Torneio) : InscricaoTorneio <br>
+> \+ cancelarInscriçãoTorneio (torneio: Torneio) : Boolean <br> 
+> \+ efetuarPagamento (valor: Double, metodo: String) : Pagamento <br>
+> \+ consultarResultadosTorneio (torneio: Torneio) : List<ResultadoTorneio> <br>
+> \+ consultarResultadosPartida (partida: Partida) : List<ResultadoPartida> <br>
 
 
 ## Inscrição no evento <br>
+> \+ validarInscricao () : Boolean <br>
 
 
 ## Inscrição no torneio <br>
+> \+ validarInscricao () : Boolean <br>
 
 
 ## Pagamento <br>
+> \+ validarPagamento (): Boolean <br>
 
 
 ## Torneio <br>
+> \+ validarInscrição () : Boolean <br>
+> \+ criarTorneio (nome: String, data: Date) : Torneio <br>
+> \+ editarTorneio (torneio: Torneio) : Boolean <br>
+> \+ cancelarTorneio (torneio: Torneio) : Boolean <br>
+> \+ adicionarResultado(partida: Partida, resultado: ResultadoPartida): Boolean <br>
 
 
 ## ResultadoTorneio <br>
+> \+ atualizarResultado () : Boolean <br>
 
 
 ## Partida <br>
+> \+ validarInscrição () : Boolean <br>
+> \+ criarPartida (jogador1: Utilizador, jogador2: Utilizador, data: DateTime) : Torneio <br>
+> \+ editarPartida (partida: Partida) : Boolean <br>
+> \+ cancelarPartida (partida: Partida) : Boolean <br>
+> \+ adicionarResultado(partida: Partida, resultado: ResultadoPartida): Boolean <br>
 
 
 ## ResultadoPartida <br>
+
 
