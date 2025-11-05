@@ -25,30 +25,6 @@
 
 ## Estado Inicial
 
->* Um utilizador pretende participar no evento como espectador e comprar algo.
-
-## Comportamento Normal
-
->* O utilizador inscreve-se no sistema como espectador.
->* Vai até à página dos produtos e seleciona o produto que deseja comprar. Após carregar no botão para comprar o produto é-lhe mostrado uma página para fazer o pagamento. Nessa página ele escolhe como pretende pagar, coloca os dados de pagamento e confirma o pagamento.
->* Após o pagamento ser feito é gerada uma caixa de informação para o informar que o pagamento foi bem sucedido e pode fazer o levantamento da compra na loja.
-
-## O Que Pode Correr Mal
-
->* O nome de utilizador que escolheu para se registar já está em uso. É mostrada uma mensagem para o informar que o registo não foi concluido e que deverá utilizar um outro nome de utilizador.
->* O produto que o utilizador pretende comprar já não está disponivel. É mostrada uma mensagem para o informar que o produto já não está disponivel.
->* Os dados de pagamento estão incorretos. É mostrada uma mensagem a informar que os dados de pagamento estão incorretos.
-
-## Estado Final
-
->* O utilizador continua registado no sistema, na página dos produtos.
-
-<br>
-
-# Cenário 3
-
-## Estado Inicial
-
 >* Um utilizador priviligiado pretende criar um torneio.
 
 ## Comportamento Normal
